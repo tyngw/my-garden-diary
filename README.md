@@ -23,13 +23,13 @@
 ## セットアップ
 
 ```bash
-npm install
+pnpm install --frozen-lockfile
 ```
 
 ## 開発サーバ起動
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 ブラウザで `http://localhost:3000` を開いて確認します。
@@ -37,8 +37,8 @@ npm run dev
 ## 品質確認
 
 ```bash
-npm run lint
-npm run build
+pnpm run lint
+pnpm run build
 ```
 
 ## ディレクトリ概要
